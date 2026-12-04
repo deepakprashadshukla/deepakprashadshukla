@@ -1,44 +1,47 @@
 # Deepak Prashad Shukla
 
-**Founder, Pearl Lemon Group · Open-source tools for practical AI and business intelligence**
+**Founder, Pearl Lemon Group · Open-source AI, search and business intelligence**
 
-I run a group of businesses spanning digital marketing, software and professional services. This is where I share reusable tools and experiments drawn from real operational problems — with an emphasis on useful software, reproducible tests and transparent limitations.
+I build and share small, practical tools drawn from the problems we encounter running a group of businesses: finding useful information, evaluating AI systems, and making operational decisions with transparent evidence.
 
-[Personal website](https://deepakshukla.com/) · [Pearl Lemon](https://pearllemon.com/) · [Public repositories](https://github.com/deepakprashadshukla?tab=repositories&type=public)
+[Personal website](https://deepakshukla.com/) · [Pearl Lemon](https://pearllemon.com/) · [Public projects](https://github.com/deepakprashadshukla?tab=repositories&type=public)
 
-## Featured open-source projects
+## Start here: tools you can actually run
 
-| Project | What you can do with it |
-| --- | --- |
-| [**Bluesky PR Monitor**](https://github.com/deepakprashadshukla/bluesky-pr-monitor) | Discover public journalist requests, podcast invitations and relevant conversations using a Python CLI or MCP client. Includes optional filtering for explicitly invited email replies, source coverage and live test evidence. |
-| [**PIP Chatbot Evaluation Kit**](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit) | Evaluate chatbot behaviour against 100 synthetic cases. Run the dependency-free Node.js toolkit or use the documented read-only MCP service. Synthetic fixtures, not a measured vendor ranking. |
-| [**UK Heating Cost Sensitivity**](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity) | Compare useful heat demand, tariffs, heat-pump COP and occupied-zone assumptions using a dependency-free Python calculator. |
+| Project | Try it | Engineering |
+| --- | --- | --- |
+| [**Bluesky PR Monitor**](https://github.com/deepakprashadshukla/bluesky-pr-monitor) | Discover public editorial requests and podcast opportunities. Filter for expressly invited email replies. | Python CLI · local MCP · public feeds · Jetstream · [release](https://github.com/deepakprashadshukla/bluesky-pr-monitor/releases/tag/v0.1.0) · [![CI](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml) |
+| [**PIP Chatbot Evaluation Kit**](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit) | Inspect 100 synthetic chatbot cases and record manual results against a separate 28-case website benchmark. | Node.js · fictional test fixtures · read-only MCP · [![CI](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml) |
+| [**UK Heating Cost Sensitivity**](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity) | Compare heating costs under user-supplied tariffs, useful heat demand and heat-pump COP. | Dependency-free Python · JSON results · mathematical sensitivity model · [![CI](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml) |
 
-**Ecosystem reference:** [Awesome Remote MCP Servers](https://github.com/deepakprashadshukla/awesome-remote-mcp-servers) is my fork of an upstream community list of hosted MCP tools, not an original project.
+These are early public projects, not claims of large adoption or independent vendor ratings. The [project guide](PROJECTS.md) explains the installation paths, scope and limitations.
 
-## What I am exploring
+### A one-minute example
 
-- **AI agents and MCP:** useful, narrowly scoped interfaces to real tools and data.
-- **Search and discovery:** transparent, source-linked research and media monitoring.
-- **Evaluation and evidence:** synthetic test cases, reproducible examples and honest reporting of failure modes.
-- **Business intelligence:** practical models that make operational decisions easier to understand.
-
-## Try something in five minutes
+Use Python 3.10+ and Git to install the tested Bluesky alpha release:
 
 ```bash
-git clone https://github.com/deepakprashadshukla/bluesky-pr-monitor.git
-cd bluesky-pr-monitor
-python monitor.py --demo
-python monitor.py --source feeds --query '#journorequest' --hours 48
+python -m pip install "git+https://github.com/deepakprashadshukla/bluesky-pr-monitor.git@v0.1.0"
+bluesky-pr-monitor --demo
+bluesky-pr-monitor --source feeds --query '#journorequest' --email-only
 ```
 
-The demo uses synthetic data. Public feed mode reads selected public accounts; it does not claim complete network-wide search. The [live verification report](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/LIVE_VERIFICATION.md) documents what actually worked, including the limits of unauthenticated indexed search.
+The demo is synthetic. Live feed searches cover selected public accounts; zero matching requests is a valid result, not a transport failure. Full indexed historical search may require an authorised account. The [verification report](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/LIVE_VERIFICATION.md) records real endpoint and MCP tests.
 
-## Working principles
+## How I approach public software
 
-Publish the useful, reusable part. Keep private customer data and credentials private. Prefer documented public interfaces, minimal dependencies and read-only defaults. Test actual integrations rather than relying solely on mock success. Make uncertainty explicit.
+- **Useful first:** solve a concrete problem and make the result easy to reproduce.
+- **Evidence over claims:** distinguish fixtures, successful API calls, human-reviewed results and verified outcomes.
+- **Privacy by default:** keep customer data, credentials and internal systems private; prefer read-only interfaces.
+- **Maintainable by design:** small tools, clear assumptions, versioned releases and regression tests.
 
-If you try a tool and find a problem, open an issue on its repository with a reproducible example. Thoughtful feedback, fixes and contributions are welcome. Each repository carries its own licence and reuse terms.
+I am especially interested in MCP integrations, AI evaluation, search and discovery, and practical models for business decisions.
+
+## Community
+
+[Awesome Remote MCP Servers](https://github.com/deepakprashadshukla/awesome-remote-mcp-servers) is my fork of an upstream community directory, not an original project. I keep upstream attribution intact.
+
+If you try a tool, a reproducible issue or thoughtful pull request is more useful than a vanity metric. Please keep bug reports free of secrets, private data and raw contact lists. Each project carries its own licence and reuse terms.
 
 ---
 
