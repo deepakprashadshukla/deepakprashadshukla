@@ -10,7 +10,7 @@ This is the navigation guide for [Deepak Prashad Shukla's public GitHub portfoli
 
 ## Bluesky PR Monitor
 
-- [Installable GitHub release v0.1.0](https://github.com/deepakprashadshukla/bluesky-pr-monitor/releases/tag/v0.1.0).
+- [Installable GitHub release v0.1.1](https://github.com/deepakprashadshukla/bluesky-pr-monitor/releases/tag/v0.1.1).
 - [MCP configuration](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/docs/MCP.md).
 - [Live verification and limits](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/LIVE_VERIFICATION.md).
 - [Prompt recipes](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/PROMPTS.md).
@@ -20,7 +20,7 @@ Public feeds and bounded live sampling can work without credentials. Indexed sea
 ## PIP Chatbot Evaluation Kit
 
 ```bash
-git clone https://github.com/deepakprashadshukla/pip-chatbot-eval-kit.git
+git clone --branch v1.1.0 https://github.com/deepakprashadshukla/pip-chatbot-eval-kit.git
 cd pip-chatbot-eval-kit
 npm test
 node cli.mjs validate
@@ -33,7 +33,7 @@ Node.js 20+. The manual scorecard has 28 fictional benchmark cases; the separate
 ## UK Heating Cost Sensitivity
 
 ```bash
-git clone https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity.git
+git clone --branch v0.2.0 https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity.git
 cd uk-heating-cost-sensitivity
 python heating_cost.py --heat-kwh 10000 --electric-pence 26.32 --gas-pence 7.97 --compare-cop 2 --compare-cop 3 --compare-cop 4 --json
 ```

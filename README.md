@@ -10,9 +10,9 @@ I build and share small, practical tools drawn from the problems we encounter ru
 
 | Project | Try it | Engineering |
 | --- | --- | --- |
-| [**Bluesky PR Monitor**](https://github.com/deepakprashadshukla/bluesky-pr-monitor) | Discover public editorial requests and podcast opportunities. Filter for expressly invited email replies. | Python CLI · local MCP · public feeds · Jetstream · [release](https://github.com/deepakprashadshukla/bluesky-pr-monitor/releases/tag/v0.1.0) · [![CI](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml) |
-| [**PIP Chatbot Evaluation Kit**](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit) | Inspect 100 synthetic chatbot cases and record manual results against a separate 28-case website benchmark. | Node.js · fictional test fixtures · read-only MCP · [![CI](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml) |
-| [**UK Heating Cost Sensitivity**](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity) | Compare heating costs under user-supplied tariffs, useful heat demand and heat-pump COP. | Dependency-free Python · JSON results · mathematical sensitivity model · [![CI](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml) |
+| [**Bluesky PR Monitor**](https://github.com/deepakprashadshukla/bluesky-pr-monitor) | Discover public editorial requests and podcast opportunities. Filter for expressly invited email replies. | Python CLI · local MCP · public feeds · Jetstream · [release](https://github.com/deepakprashadshukla/bluesky-pr-monitor/releases/tag/v0.1.1) · [![CI](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml) |
+| [**PIP Chatbot Evaluation Kit**](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit) | Inspect 100 synthetic chatbot cases and record manual results against a separate 28-case website benchmark. | Node.js · fictional test fixtures · read-only MCP · [release](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/releases/tag/v1.1.0) · [![CI](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml) |
+| [**UK Heating Cost Sensitivity**](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity) | Compare heating costs under user-supplied tariffs, useful heat demand and heat-pump COP. | Dependency-free Python · JSON results · mathematical sensitivity model · [release](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/releases/tag/v0.2.0) · [![CI](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml) |
 
 These are early public projects, not claims of large adoption or independent vendor ratings. The [project guide](PROJECTS.md) explains the installation paths, scope and limitations.
 
@@ -21,7 +21,7 @@ These are early public projects, not claims of large adoption or independent ven
 Use Python 3.10+ and Git to install the tested Bluesky alpha release:
 
 ```bash
-python -m pip install "git+https://github.com/deepakprashadshukla/bluesky-pr-monitor.git@v0.1.0"
+python -m pip install "git+https://github.com/deepakprashadshukla/bluesky-pr-monitor.git@v0.1.1"
 bluesky-pr-monitor --demo
 bluesky-pr-monitor --source feeds --query '#journorequest' --email-only
 ```
