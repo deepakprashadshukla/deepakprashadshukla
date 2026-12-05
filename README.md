@@ -1,48 +1,47 @@
 # Deepak Prashad Shukla
 
-**Founder, Pearl Lemon Group · Open-source AI, search and business intelligence**
+**Founder, Pearl Lemon Group · AI agents, search and practical open-source software**
 
-I build and share small, practical tools drawn from the problems we encounter running a group of businesses: finding useful information, evaluating AI systems, and making operational decisions with transparent evidence.
+Running a group of businesses involves an astonishing number of spreadsheets, repetitive searches and things that ought to take five minutes but somehow take an afternoon. This is where I share small tools that tackle those problems.
 
-[Personal website](https://deepakshukla.com/) · [Pearl Lemon](https://pearllemon.com/) · [Public projects](https://github.com/deepakprashadshukla?tab=repositories&type=public)
+I am particularly interested in making AI agents useful outside a demo: finding information, testing the answers they give, and making their results reproducible.
 
-## Start here: tools you can actually run
+[Personal site](https://deepakshukla.com/) · [Pearl Lemon](https://pearllemon.com/) · [Project guide](PROJECTS.md)
 
-| Project | Try it | Engineering |
-| --- | --- | --- |
-| [**Bluesky PR Monitor**](https://github.com/deepakprashadshukla/bluesky-pr-monitor) | Discover public editorial requests and podcast opportunities. Filter for expressly invited email replies. | Python CLI · local MCP · public feeds · Jetstream · [release](https://github.com/deepakprashadshukla/bluesky-pr-monitor/releases/tag/v0.1.1) · [![CI](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml) |
-| [**PIP Chatbot Evaluation Kit**](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit) | Inspect 100 synthetic chatbot cases and record manual results against a separate 28-case website benchmark. | Node.js · fictional test fixtures · read-only MCP · [release](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/releases/tag/v1.1.0) · [![CI](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml) |
-| [**UK Heating Cost Sensitivity**](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity) | Compare heating costs under user-supplied tariffs, useful heat demand and heat-pump COP. | Dependency-free Python · JSON results · mathematical sensitivity model · [release](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/releases/tag/v0.2.0) · [![CI](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml) |
+## Three things to try
 
-These are early public projects, not claims of large adoption or independent vendor ratings. The [project guide](PROJECTS.md) explains the installation paths, scope and limitations.
+| Project | Start here |
+| --- | --- |
+| [**Bluesky PR Monitor**](https://github.com/deepakprashadshukla/bluesky-pr-monitor) | Find journalist requests, podcast invitations and public conversations. Python CLI and local MCP, with anonymous access to selected feeds. [Prompt recipes](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/PROMPTS.md) · [Glama listing](https://glama.ai/mcp/servers/deepakprashadshukla/bluesky-pr-monitor) |
+| [**PIP Chatbot Evaluation Kit**](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit) | Put a chatbot through 100 fictional test cases or work through a separate 28-case manual benchmark. Node.js, read-only remote MCP and a [browser workbench](https://chatbotpricing.com/lab/website-chatbot-benchmark/). |
+| [**UK Heating Cost Sensitivity**](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity) | Compare heating costs using your own assumptions instead of somebody else's sales pitch. Dependency-free Python and an [interactive calculator](https://infraredheatinginstallers.co.uk/tools/running-cost-calculator). |
 
-### A one-minute example
+## Try a tool in a minute
 
-Use Python 3.10+ and Git to install the tested Bluesky alpha release:
+Python 3.10+ and Git:
 
 ```bash
 python -m pip install "git+https://github.com/deepakprashadshukla/bluesky-pr-monitor.git@v0.1.1"
-bluesky-pr-monitor --demo
+bluesky-pr-monitor --demo --format markdown
 bluesky-pr-monitor --source feeds --query '#journorequest' --email-only
 ```
 
-The demo is synthetic. Live feed searches cover selected public accounts; zero matching requests is a valid result, not a transport failure. Full indexed historical search may require an authorised account. The [verification report](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/LIVE_VERIFICATION.md) records real endpoint and MCP tests.
+The first command after installation uses synthetic examples; the second queries selected public feeds. Finding nothing is a perfectly valid result. For historical network-wide search you may need your own authorised account. [See the live test evidence](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/LIVE_VERIFICATION.md).
 
-## How I approach public software
+## Releases and tests
 
-- **Useful first:** solve a concrete problem and make the result easy to reproduce.
-- **Evidence over claims:** distinguish fixtures, successful API calls, human-reviewed results and verified outcomes.
-- **Privacy by default:** keep customer data, credentials and internal systems private; prefer read-only interfaces.
-- **Maintainable by design:** small tools, clear assumptions, versioned releases and regression tests.
+| Release | Automated tests |
+| --- | --- |
+| [Bluesky PR Monitor v0.1.1](https://github.com/deepakprashadshukla/bluesky-pr-monitor/releases/tag/v0.1.1) | [![CI](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/bluesky-pr-monitor/actions/workflows/tests.yml) |
+| [PIP Chatbot Evaluation Kit v1.1.0](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/releases/tag/v1.1.0) | [![CI](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/workflows/tests.yml) |
+| [UK Heating Cost Sensitivity v0.2.0](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/releases/tag/v0.2.0) | [![CI](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml/badge.svg)](https://github.com/deepakprashadshukla/uk-heating-cost-sensitivity/actions/workflows/tests.yml) |
 
-I am especially interested in MCP integrations, AI evaluation, search and discovery, and practical models for business decisions.
+These are early public projects, with documented assumptions and limitations. The [project guide](PROJECTS.md) covers installation and scope. Client data, credentials and internal systems stay private.
 
-## Community
+## Open-source community
 
-[Awesome Remote MCP Servers](https://github.com/deepakprashadshukla/awesome-remote-mcp-servers) is my fork of an upstream community directory, not an original project. I keep upstream attribution intact.
+The Bluesky monitor was [added to Awesome MCP Servers](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/886) on 4 December 2026. My [Awesome Remote MCP Servers fork](https://github.com/deepakprashadshukla/awesome-remote-mcp-servers) follows an upstream community directory; it is not an original project.
 
-If you try a tool, a reproducible issue or thoughtful pull request is more useful than a vanity metric. Please keep bug reports free of secrets, private data and raw contact lists. Each project carries its own licence and reuse terms.
+If something breaks, I'd much rather hear about it than have it quietly fail for the next person. Open a reproducible issue or a focused pull request in the relevant repository. Please use redacted examples rather than private data, secrets or contact lists.
 
----
-
-**Built from business problems. Shared for developers and operators.**
+If these are your kinds of problems too, feel free to follow along.
