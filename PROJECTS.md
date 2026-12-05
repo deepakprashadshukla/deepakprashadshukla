@@ -14,6 +14,7 @@ This is the navigation guide for [Deepak Prashad Shukla's public GitHub portfoli
 - [MCP configuration](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/docs/MCP.md).
 - [Live verification and limits](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/LIVE_VERIFICATION.md).
 - [Prompt recipes](https://github.com/deepakprashadshukla/bluesky-pr-monitor/blob/main/PROMPTS.md).
+- [Glama directory listing](https://glama.ai/mcp/servers/deepakprashadshukla/bluesky-pr-monitor) and [accepted Awesome MCP Servers submission](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/886).
 
 Public feeds and bounded live sampling can work without credentials. Indexed search may require your own authorised Bluesky account. This is read-only discovery, not an outreach system. The project is MIT licensed.
 
@@ -28,7 +29,7 @@ node scorecard.mjs template > my-review.json
 node scorecard.mjs summarize my-review.json
 ```
 
-Node.js 20+. The manual scorecard has 28 fictional benchmark cases; the separate original corpus has 100. Code is MIT licensed; the fictional data retains the stated evaluation-with-attribution terms. Keep real evaluation records private. Use the repository or published GitHub source release; check registry availability before attempting an npm registry install. The [remote MCP documentation](https://mcp.chatbotpricing.com/) describes four read-only tools.
+Node.js 20+. The manual scorecard has 28 fictional benchmark cases; the separate original corpus has 100. Code is MIT licensed; the fictional data retains the stated evaluation-with-attribution terms. Keep real evaluation records private. Use the repository or published GitHub source release; check registry availability before attempting an npm registry install. The [remote MCP documentation](https://mcp.chatbotpricing.com/) describes four read-only tools. The [26 November 2026 registry publishing workflow](https://github.com/deepakprashadshukla/pip-chatbot-eval-kit/actions/runs/45838762594) verified the remote service and reported a successful official MCP Registry submission; consult the live registry for its current availability. Try the [browser benchmark workbench](https://chatbotpricing.com/lab/website-chatbot-benchmark/) without installing the toolkit.
 
 ## UK Heating Cost Sensitivity
 
